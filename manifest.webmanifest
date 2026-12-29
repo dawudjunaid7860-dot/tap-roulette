@@ -1,0 +1,19 @@
+{
+  "name": "Tap Roulette",
+  "short_name": "Tap Roulette",
+  "description": "16 instant mini-games. A new game every 90 seconds.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0B0B",
+  "theme_color": "#43511C",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
