@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#43511C">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Tap Roulette">
 
 
@@ -33,7 +33,7 @@ button{font-family:inherit;cursor:pointer;min-height:44px}
 button:active{transform:scale(.97)}
 
 /* Top bar — just title + 2 buttons */
-.topbar{flex-shrink:0;padding:10px 14px 0;width:100%}
+.topbar{flex-shrink:0;padding:calc(10px + env(safe-area-inset-top)) 14px 0;width:100%}
 .top-inner{max-width:620px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .logo{font-family:"Baloo 2",cursive;font-weight:800;font-size:20px;line-height:1;letter-spacing:-.02em;display:flex;align-items:center;gap:8px}
 .logo span{color:var(--olive)}
